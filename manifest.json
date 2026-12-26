@@ -1,0 +1,29 @@
+{
+ "title": "Aurelia Vale",
+ "seed": 20261225,
+ "commit": "pending-push",
+ "claims": [
+  {
+   "claim": "map character route task village horse",
+   "screenshot": "1-village.jpg"
+  },
+  {
+   "claim": "frost biome horse combat enemies landmark route task",
+   "screenshot": "2-frost-combat.jpg"
+  },
+  {
+   "claim": "parchment map landmarks route biomes",
+   "screenshot": "3-parchment-map.jpg"
+  },
+  {
+   "claim": "ember biome combat enemies ruins route task",
+   "screenshot": "4-ember-combat.jpg"
+  }
+ ],
+ "hashes": {
+  "1-village.jpg": "299d2050860f7ea7754c85cc931eff6bd14cae15cfacbedace08ceb6622351c6",
+  "2-frost-combat.jpg": "ab5f6a2fece2654782ac57d42d9b41256c1fc4b523c635b3540e07b5003f0f93",
+  "3-parchment-map.jpg": "6c59ce526ba7b011dfddc4f4bee4839907d17923d6854a5dbcac06cda306822e",
+  "4-ember-combat.jpg": "a4c4520bbe39b83f7787fadb47480f703dd6c18e629a437b3a5f7b0978e01146"
+ }
+}
